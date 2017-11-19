@@ -5,7 +5,7 @@
         id: 1,
         ISBN: 12391023910,
         title: 'Book Title',
-        author_id: 8,
+        author: string,
         summary: 'summary of book',
         review_id: [1, 2..],
         tag_id: [1, 2..]
