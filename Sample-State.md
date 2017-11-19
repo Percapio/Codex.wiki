@@ -2,7 +2,8 @@
       entities: {
     books: {
       1: {
-        id: ISBN,
+        id: 1,
+        ISBN: 12391023910,
         title: 'Book Title',
         author_id: 8,
         summary: 'summary of book',
