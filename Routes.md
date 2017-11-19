@@ -5,6 +5,8 @@
 * /books/:id -> BookReview, BookRatings, CurrentReading, WantToRead
 * /books/bookshelf/:id -> Bookshelf
 * /books/new -> AddBook w/Tags
+* /books/reviews/ -> Reviews
+* /books/reviews/new -> Add review
 
 ***
 
