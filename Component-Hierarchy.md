@@ -1,35 +1,42 @@
 Component Hierarchy
 
-Questions to Answer:
-* What views are required?
-App
- -Navbar
- -Session
- -Profile
+## **Root**
+### App
+* Navbar
+* MainPage
+* Footer
 
-Mainpage
- -Genres
-  -Search
-  -Tags
- -Review
-  -Books
-  -Bookshelves
-  -Read Status
- -Group
-  
-Footer
- -Navbar
+***
 
-* How can these views be broken down into React components? Think boxes-in-boxes.
-  Genres: 
-  Search:
-  Tags:
-  Review:
-  Books:
-  Bookshelves:
-  Read Status:
+## **Navbar**
+### Session
+* LoginForm:       route => login
+* Signup:          route => signup
+### Search (bonus)
 
+***
 
-* Which components can be reused in different components?
-* What data does each component need from our redux state?
-* Does it need to connect to the store or can it be passed down from a parent as props?
+## **MainPage**
+### Landing Page
+1. LeftContainer   route => #/show
+* CurrentReading
+* WantToRead
+
+2. MainContainer   route => #/
+* DiscoverBook
+* BookReviews
+* BookRatings
+
+3. RightContainer  route => #/index
+* BookShelf
+* BookReviews
+* BookRatings
+
+***
+
+## Footer
+### Nav            
+route => #/footer
+* About
+* Github
+* MainPage
