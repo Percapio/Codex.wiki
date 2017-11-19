@@ -31,6 +31,7 @@ Component Hierarchy
 * BookShelf
 * BookReviews
 * BookRatings
+* AddBook w/Tags (bonus)
 
 ***
 
