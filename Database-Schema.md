@@ -1,1 +1,46 @@
-Database Schema
+## Users
+| column name | data type | details | 
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| username  | string | not null, indexed, unique |
+| password_digest | string | not null |
+| session_token | string | not null, indexed, unique |
+| email | string | not null, indexed, unique |
+| ----------- | --------- | ------- |
+
+## Books
+| column name | data type | details | 
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| title | string | not null |
+| author | string | not null |
+| summary | text | not null |
+| ISBN | integer | not null, indexed, unique |
+| ----------- | --------- | ------- |
+
+## Bookshelves
+| column name | data type | details | 
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| title | string | not null |
+| owner_id | integer | not null, foreign key |
+| description | text | not null |
+| ----------- | --------- | ------- |
+
+## Reviews
+| column name | data type | details | 
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| title | string | not null |
+| author_id | integer | not null, foreign key |
+| description | text | not null |
+| ----------- | --------- | ------- |
+
+## Tags
+| column name | data type | details | 
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| title | string | not null |
+| books_id | integer |  |
+| description | text | not null |
+| ----------- | --------- | ------- |
