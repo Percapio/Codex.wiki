@@ -3,7 +3,7 @@
 * /signup
 * /books -> DiscoverBooks
 * /books/:id -> BookReview, BookRatings, CurrentReading, WantToRead
-* /books/bookshelf/:id -> Bookshelf
+* /bookshelf/:id -> Bookshelf
 * /books/new -> AddBook w/Tags
 * /books/reviews/ -> Reviews
 * /books/reviews/new -> Add review
@@ -20,10 +20,10 @@
 * POST `/api/books` -> creates a specific book
 
 ### Bookshelf
-* POST `/api/books/bookshelf` -> CREATES a specific bookshelf
-* GET `/api/books/bookshelf/:id` -> returns specific bookshelf
-* PATCH `/api/books/bookshelf/:id` -> edits a specific bookshelf
-* DELETE `/api/books/bookshelf/:id` -> deletes a specific bookshelf
+* POST `/api/bookshelf` -> CREATES a specific bookshelf
+* GET `/api/bookshelf/:id` -> returns specific bookshelf
+* PATCH `/api/bookshelf/:id` -> edits a specific bookshelf
+* DELETE `/api/bookshelf/:id` -> deletes a specific bookshelf
 
 ### Review
 * POST `/api/books/review/` -> creates a specific review
