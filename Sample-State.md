@@ -24,7 +24,9 @@
         id: 1,
         username: 'username',
         email: 'email',
-        bookshelves: [1, 2..]
+        bookshelves: [1, 2..],
+        current_reading_id: 4,
+        want_to_read_id: 5
       }
     }
     },
@@ -35,8 +37,9 @@
     session: {
       id: 1,
       username: 'username',
-      bookshelves: [1, 2..],
-      current_reading_id: 4,
-      want_to_read_id: 5
+    },
+    bookshelf: {
+      id: 1,
+      
     }
     }
