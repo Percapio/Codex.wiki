@@ -44,6 +44,6 @@
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | title | string | not null |
-| book_id | integer | not null, foreign key |
+| book_id | integer | foreign key |
 | description | text | not null |
 | ----------- | --------- | ------- |
