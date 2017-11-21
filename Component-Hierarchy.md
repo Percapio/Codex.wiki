@@ -25,14 +25,14 @@ route => #/
 
 2. MainContainer
 * DiscoverBook => subContainer
-* BookReviews
-* BookRatings
+* * BookReviews
+* * BookRatings
 
 3. RightContainer
 * BookShelf => subContainer
-* BookReviews
-* BookRatings
-* AddBook w/Tags (bonus)
+* * BookReviews
+* * BookRatings
+* * AddBook w/Tags (bonus)
 
 ***
 
