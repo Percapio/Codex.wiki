@@ -2,7 +2,7 @@
       entities: {
     books: {
       1: {
-        id: 1,
+        id: ISBN,
         ISBN: 12391023910,
         title: 'Book Title',
         author: 'first and last name',
@@ -40,6 +40,8 @@
     },
     bookshelf: {
       id: 1,
-      
+      owner_id: 1,
+      title: 'some_name',
+      description: 'some_info'
     }
     }
