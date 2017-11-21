@@ -15,6 +15,8 @@
 | title | string | not null |
 | author | string | not null |
 | summary | text | not null |
+| bookshelf_id | integer | foreign key |
+| img_url | string |  |
 | ISBN | integer | not null, indexed, unique |
 | ----------- | --------- | ------- |
 
@@ -33,6 +35,7 @@
 | id | integer | not null, primary key |
 | title | string | not null |
 | author_id | integer | not null, foreign key |
+| book_id | integer | not null, foreign key |
 | description | text | not null |
 | ----------- | --------- | ------- |
 
@@ -41,6 +44,6 @@
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | title | string | not null |
-| books_id | integer |  |
+| book_id | integer | not null, foreign key |
 | description | text | not null |
 | ----------- | --------- | ------- |
