@@ -18,17 +18,18 @@ Component Hierarchy
 
 ## **MainPage**
 ### Landing Page
-1. LeftContainer   route => #/show
-* CurrentReading
-* WantToRead
+route => #/
+1. LeftContainer
+* CurrentReading => subContainer
+* WantToRead => subContainer
 
-2. MainContainer   route => #/
-* DiscoverBook
+2. MainContainer
+* DiscoverBook => subContainer
 * BookReviews
 * BookRatings
 
-3. RightContainer  route => #/index
-* BookShelf
+3. RightContainer
+* BookShelf => subContainer
 * BookReviews
 * BookRatings
 * AddBook w/Tags (bonus)
