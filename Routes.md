@@ -17,10 +17,9 @@
 ### Books
 * GET `/api/books` -> returns book feed
 * GET `/api/books/:id` -> returns specific book
-* POST `/api/books` -> creates a specific book
 
 ### Bookshelf
-* POST `/api/bookshelf` -> CREATES a specific bookshelf
+* POST `/api/bookshelf` -> creates a specific bookshelf
 * GET `/api/bookshelf/:id` -> returns specific bookshelf
 * PATCH `/api/bookshelf/:id` -> edits a specific bookshelf
 * DELETE `/api/bookshelf/:id` -> deletes a specific bookshelf
