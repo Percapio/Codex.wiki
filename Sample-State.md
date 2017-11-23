@@ -28,6 +28,12 @@
         current_reading_id: 4,
         want_to_read_id: 5
       }
+    },
+    bookshelf: {
+      id: 1,
+      owner_id: 1,
+      title: 'some_name',
+      description: 'some_info'
     }
     },
     errors: {
@@ -37,11 +43,6 @@
     session: {
       id: 1,
       username: 'username',
-    },
-    bookshelf: {
-      id: 1,
-      owner_id: 1,
-      title: 'some_name',
-      description: 'some_info'
     }
+
     }
